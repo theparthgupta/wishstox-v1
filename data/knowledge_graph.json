@@ -1,0 +1,2919 @@
+[
+  {
+    "group": "Tata",
+    "company": "Tata Consultancy Services",
+    "ticker": "TCS",
+    "sector": "IT Services",
+    "keywords": [
+      "tcs",
+      "tata consultancy",
+      "tata consultancy services",
+      "it services",
+      "software outsourcing"
+    ],
+    "sensitivity": [
+      "USD/INR",
+      "US tech spending",
+      "visa policy",
+      "H1B",
+      "US recession"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Tata Motors",
+    "ticker": "TATAMOTORS",
+    "sector": "Automobile",
+    "keywords": [
+      "tata motors",
+      "jaguar land rover",
+      "jlr",
+      "tata ev",
+      "nexon",
+      "harrier"
+    ],
+    "sensitivity": [
+      "steel prices",
+      "EV policy",
+      "UK economy",
+      "semiconductor supply",
+      "auto sales data"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Tata Steel",
+    "ticker": "TATASTEEL",
+    "sector": "Steel & Mining",
+    "keywords": [
+      "tata steel",
+      "steel production",
+      "corus",
+      "tata metaliks"
+    ],
+    "sensitivity": [
+      "iron ore prices",
+      "China steel demand",
+      "anti-dumping duty",
+      "infrastructure capex"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Tata Power",
+    "ticker": "TATAPOWER",
+    "sector": "Power & Utilities",
+    "keywords": [
+      "tata power",
+      "tata power solar",
+      "solar power tata"
+    ],
+    "sensitivity": [
+      "coal prices",
+      "solar policy",
+      "renewable energy",
+      "power tariffs",
+      "discom payments"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Tata Elxsi",
+    "ticker": "TATAELXSI",
+    "sector": "IT Services",
+    "keywords": [
+      "tata elxsi",
+      "automotive software",
+      "embedded systems tata"
+    ],
+    "sensitivity": [
+      "USD/INR",
+      "auto industry software",
+      "semiconductor design"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Tata Chemicals",
+    "ticker": "TATACHEM",
+    "sector": "Chemicals",
+    "keywords": [
+      "tata chemicals",
+      "rallis india",
+      "tata salt"
+    ],
+    "sensitivity": [
+      "natural gas prices",
+      "fertilizer policy",
+      "agrochemicals"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Tata Communications",
+    "ticker": "TATACOMM",
+    "sector": "Telecom",
+    "keywords": [
+      "tata communications",
+      "tata comm",
+      "data center tata"
+    ],
+    "sensitivity": [
+      "telecom policy",
+      "5G rollout",
+      "USD/INR"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Voltas",
+    "ticker": "VOLTAS",
+    "sector": "Consumer Durables",
+    "keywords": [
+      "voltas",
+      "ac sales",
+      "air conditioner voltas",
+      "voltas beko"
+    ],
+    "sensitivity": [
+      "summer heat",
+      "heatwave",
+      "monsoon",
+      "copper prices",
+      "real estate activity"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Titan Company",
+    "ticker": "TITAN",
+    "sector": "Jewellery & Watches",
+    "keywords": [
+      "titan",
+      "tanishq",
+      "fastrack",
+      "titan watches",
+      "jewellery titan"
+    ],
+    "sensitivity": [
+      "gold prices",
+      "wedding season",
+      "consumer sentiment",
+      "import duty on gold"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Indian Hotels Company",
+    "ticker": "INDHOTEL",
+    "sector": "Hospitality",
+    "keywords": [
+      "indian hotels",
+      "taj hotels",
+      "ihcl",
+      "taj group",
+      "vivanta"
+    ],
+    "sensitivity": [
+      "tourism policy",
+      "foreign tourist arrivals",
+      "aviation sector",
+      "G20 events"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Tata Investment Corporation",
+    "ticker": "TATAINVEST",
+    "sector": "NBFC",
+    "keywords": [
+      "tata investment",
+      "tata investment corporation"
+    ],
+    "sensitivity": [
+      "market rally",
+      "Tata group performance",
+      "dividend income"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Trent",
+    "ticker": "TRENT",
+    "sector": "Retail",
+    "keywords": [
+      "trent",
+      "westside",
+      "zudio",
+      "tata retail"
+    ],
+    "sensitivity": [
+      "consumer spending",
+      "fast fashion",
+      "real estate rentals",
+      "GST on textiles"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Tata Metaliks",
+    "ticker": "TATAMETALI",
+    "sector": "Steel & Mining",
+    "keywords": [
+      "tata metaliks",
+      "pig iron",
+      "ductile iron pipe"
+    ],
+    "sensitivity": [
+      "iron ore",
+      "pig iron prices",
+      "infrastructure spending"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Tata Technologies",
+    "ticker": "TATATECH",
+    "sector": "IT Services",
+    "keywords": [
+      "tata technologies",
+      "engineering services",
+      "tata tech"
+    ],
+    "sensitivity": [
+      "automotive R&D spending",
+      "USD/INR",
+      "EV transition"
+    ]
+  },
+  {
+    "group": "Tata",
+    "company": "Tata Consumer Products",
+    "ticker": "TATACONSUM",
+    "sector": "FMCG",
+    "keywords": [
+      "tata consumer",
+      "tata tea",
+      "tetley",
+      "eight o clock",
+      "tata salt consumer"
+    ],
+    "sensitivity": [
+      "tea prices",
+      "commodity inflation",
+      "rural consumption",
+      "monsoon"
+    ]
+  },
+  {
+    "group": "Adani",
+    "company": "Adani Enterprises",
+    "ticker": "ADANIENT",
+    "sector": "Conglomerate",
+    "keywords": [
+      "adani enterprises",
+      "adani group",
+      "gautam adani",
+      "adani airports",
+      "adani data center"
+    ],
+    "sensitivity": [
+      "government contracts",
+      "airport privatization",
+      "coal import policy",
+      "regulatory action on adani"
+    ]
+  },
+  {
+    "group": "Adani",
+    "company": "Adani Ports & SEZ",
+    "ticker": "ADANIPORTS",
+    "sector": "Port & Logistics",
+    "keywords": [
+      "adani ports",
+      "mundra port",
+      "dhamra port",
+      "adani logistics"
+    ],
+    "sensitivity": [
+      "import/export volumes",
+      "trade policy",
+      "container shipping rates",
+      "coal imports"
+    ]
+  },
+  {
+    "group": "Adani",
+    "company": "Adani Power",
+    "ticker": "ADANIPOWER",
+    "sector": "Power & Utilities",
+    "keywords": [
+      "adani power",
+      "thermal power adani"
+    ],
+    "sensitivity": [
+      "coal prices",
+      "power purchase agreements",
+      "discom dues",
+      "imported coal"
+    ]
+  },
+  {
+    "group": "Adani",
+    "company": "Adani Energy Solutions",
+    "ticker": "ADANIENSOL",
+    "sector": "Power Transmission",
+    "keywords": [
+      "adani energy solutions",
+      "adani transmission",
+      "power transmission adani"
+    ],
+    "sensitivity": [
+      "power tariff regulation",
+      "renewable energy integration",
+      "discom payments"
+    ]
+  },
+  {
+    "group": "Adani",
+    "company": "Adani Green Energy",
+    "ticker": "ADANIGREEN",
+    "sector": "Renewable Energy",
+    "keywords": [
+      "adani green",
+      "adani solar",
+      "renewable energy adani",
+      "solar park adani"
+    ],
+    "sensitivity": [
+      "solar panel prices",
+      "renewable energy policy",
+      "green hydrogen",
+      "power tariffs"
+    ]
+  },
+  {
+    "group": "Adani",
+    "company": "Adani Total Gas",
+    "ticker": "ATGL",
+    "sector": "Gas Distribution",
+    "keywords": [
+      "adani total gas",
+      "city gas distribution",
+      "adani gas",
+      "cng adani"
+    ],
+    "sensitivity": [
+      "natural gas prices",
+      "CNG policy",
+      "city gas distribution licenses",
+      "APM gas allocation"
+    ]
+  },
+  {
+    "group": "Adani",
+    "company": "Adani Wilmar",
+    "ticker": "ADANIWILMAR",
+    "sector": "FMCG",
+    "keywords": [
+      "adani wilmar",
+      "fortune oil",
+      "edible oil adani",
+      "fortune brand"
+    ],
+    "sensitivity": [
+      "palm oil prices",
+      "soybean oil",
+      "edible oil import duty",
+      "MSP policy"
+    ]
+  },
+  {
+    "group": "Adani",
+    "company": "NDTV",
+    "ticker": "NDTV",
+    "sector": "Media",
+    "keywords": [
+      "ndtv",
+      "new delhi television",
+      "ndtv adani"
+    ],
+    "sensitivity": [
+      "media regulation",
+      "advertising spend",
+      "OTT competition"
+    ]
+  },
+  {
+    "group": "Adani",
+    "company": "Ambuja Cements",
+    "ticker": "AMBUJACEM",
+    "sector": "Cement",
+    "keywords": [
+      "ambuja cement",
+      "ambuja cements",
+      "adani cement"
+    ],
+    "sensitivity": [
+      "infrastructure spending",
+      "housing activity",
+      "coal prices",
+      "freight costs",
+      "limestone availability"
+    ]
+  },
+  {
+    "group": "Adani",
+    "company": "ACC",
+    "ticker": "ACC",
+    "sector": "Cement",
+    "keywords": [
+      "acc",
+      "acc cement",
+      "acc limited"
+    ],
+    "sensitivity": [
+      "infrastructure spending",
+      "housing activity",
+      "coal prices",
+      "cement demand"
+    ]
+  },
+  {
+    "group": "Reliance",
+    "company": "Reliance Industries",
+    "ticker": "RELIANCE",
+    "sector": "Conglomerate",
+    "keywords": [
+      "reliance",
+      "reliance industries",
+      "mukesh ambani",
+      "ril",
+      "jio",
+      "reliance retail"
+    ],
+    "sensitivity": [
+      "crude oil prices",
+      "telecom tariffs",
+      "retail competition",
+      "new energy policy",
+      "GRM margins"
+    ]
+  },
+  {
+    "group": "Reliance",
+    "company": "Jio Financial Services",
+    "ticker": "JIOFIN",
+    "sector": "NBFC / Fintech",
+    "keywords": [
+      "jio financial",
+      "jio finance",
+      "jio payments bank",
+      "reliance fintech"
+    ],
+    "sensitivity": [
+      "RBI fintech regulation",
+      "insurance JV",
+      "BlackRock partnership"
+    ]
+  },
+  {
+    "group": "Reliance",
+    "company": "Network18 Media",
+    "ticker": "NETWORK18",
+    "sector": "Media",
+    "keywords": [
+      "network18",
+      "cnbc tv18",
+      "colors",
+      "news18",
+      "reliance media"
+    ],
+    "sensitivity": [
+      "advertising market",
+      "OTT streaming",
+      "content regulation"
+    ]
+  },
+  {
+    "group": "Reliance",
+    "company": "TV18 Broadcast",
+    "ticker": "TV18BRDCST",
+    "sector": "Media",
+    "keywords": [
+      "tv18",
+      "tv18 broadcast",
+      "cnbc awaaz"
+    ],
+    "sensitivity": [
+      "advertising revenue",
+      "broadcaster regulation",
+      "digital media competition"
+    ]
+  },
+  {
+    "group": "Reliance",
+    "company": "Hathway Cable",
+    "ticker": "HATHWAY",
+    "sector": "Cable & Broadband",
+    "keywords": [
+      "hathway",
+      "hathway cable",
+      "cable broadband"
+    ],
+    "sensitivity": [
+      "broadband competition",
+      "Jio fiber",
+      "TRAI tariff orders"
+    ]
+  },
+  {
+    "group": "Reliance",
+    "company": "Den Networks",
+    "ticker": "DENNETWORK",
+    "sector": "Cable TV",
+    "keywords": [
+      "den networks",
+      "den cable",
+      "cable tv den"
+    ],
+    "sensitivity": [
+      "cable TV subscriber base",
+      "OTT cord-cutting",
+      "TRAI regulation"
+    ]
+  },
+  {
+    "group": "Mahindra",
+    "company": "Mahindra & Mahindra",
+    "ticker": "M&M",
+    "sector": "Automobile",
+    "keywords": [
+      "mahindra",
+      "m&m",
+      "scorpio",
+      "thar",
+      "xuv",
+      "mahindra tractors",
+      "mahindra farm equipment"
+    ],
+    "sensitivity": [
+      "rural economy",
+      "monsoon",
+      "fuel prices",
+      "EV policy",
+      "farm income",
+      "steel prices"
+    ]
+  },
+  {
+    "group": "Mahindra",
+    "company": "Tech Mahindra",
+    "ticker": "TECHM",
+    "sector": "IT Services",
+    "keywords": [
+      "tech mahindra",
+      "techm",
+      "tech m",
+      "telecom it",
+      "mahindra tech"
+    ],
+    "sensitivity": [
+      "USD/INR",
+      "telecom capex",
+      "5G spending",
+      "US recession"
+    ]
+  },
+  {
+    "group": "Mahindra",
+    "company": "Mahindra Finance",
+    "ticker": "M&MFIN",
+    "sector": "NBFC",
+    "keywords": [
+      "mahindra finance",
+      "mahindra rural finance",
+      "mahindra financial services"
+    ],
+    "sensitivity": [
+      "RBI rate changes",
+      "rural credit demand",
+      "NPA in rural areas",
+      "tractor loan demand"
+    ]
+  },
+  {
+    "group": "Mahindra",
+    "company": "Mahindra Lifespace",
+    "ticker": "MAHLIFE",
+    "sector": "Real Estate",
+    "keywords": [
+      "mahindra lifespace",
+      "mahindra real estate",
+      "mahindra homes"
+    ],
+    "sensitivity": [
+      "RBI rates",
+      "housing demand",
+      "affordable housing policy"
+    ]
+  },
+  {
+    "group": "Mahindra",
+    "company": "Mahindra Holidays",
+    "ticker": "MHRIL",
+    "sector": "Hospitality",
+    "keywords": [
+      "mahindra holidays",
+      "club mahindra",
+      "mhril"
+    ],
+    "sensitivity": [
+      "domestic tourism",
+      "consumer discretionary spending",
+      "COVID restrictions"
+    ]
+  },
+  {
+    "group": "Birla",
+    "company": "UltraTech Cement",
+    "ticker": "ULTRACEMCO",
+    "sector": "Cement",
+    "keywords": [
+      "ultratech",
+      "ultratech cement",
+      "birla cement",
+      "aditya birla cement"
+    ],
+    "sensitivity": [
+      "infrastructure capex",
+      "housing starts",
+      "coal prices",
+      "logistics costs"
+    ]
+  },
+  {
+    "group": "Birla",
+    "company": "Grasim Industries",
+    "ticker": "GRASIM",
+    "sector": "Diversified",
+    "keywords": [
+      "grasim",
+      "grasim industries",
+      "aditya birla",
+      "viscose staple fibre",
+      "birla paints"
+    ],
+    "sensitivity": [
+      "textile demand",
+      "caustic soda prices",
+      "paint market competition"
+    ]
+  },
+  {
+    "group": "Birla",
+    "company": "Hindalco Industries",
+    "ticker": "HINDALCO",
+    "sector": "Aluminium & Copper",
+    "keywords": [
+      "hindalco",
+      "novelis",
+      "aluminium hindalco",
+      "copper hindalco"
+    ],
+    "sensitivity": [
+      "aluminium LME prices",
+      "copper prices",
+      "China aluminium output",
+      "auto demand for aluminium"
+    ]
+  },
+  {
+    "group": "Birla",
+    "company": "Aditya Birla Capital",
+    "ticker": "ABCAPITAL",
+    "sector": "NBFC / Financial Services",
+    "keywords": [
+      "aditya birla capital",
+      "ab capital",
+      "birla financial",
+      "birla sun life"
+    ],
+    "sensitivity": [
+      "RBI rates",
+      "insurance penetration",
+      "mutual fund flows"
+    ]
+  },
+  {
+    "group": "Birla",
+    "company": "Aditya Birla Fashion",
+    "ticker": "ABFRL",
+    "sector": "Retail / Apparel",
+    "keywords": [
+      "aditya birla fashion",
+      "abfrl",
+      "pantaloons",
+      "allen solly",
+      "louis philippe"
+    ],
+    "sensitivity": [
+      "consumer spending",
+      "mall retail",
+      "GST on textiles",
+      "cotton prices"
+    ]
+  },
+  {
+    "group": "Birla",
+    "company": "Vodafone Idea",
+    "ticker": "IDEA",
+    "sector": "Telecom",
+    "keywords": [
+      "vodafone idea",
+      "vi telecom",
+      "idea cellular",
+      "vi network"
+    ],
+    "sensitivity": [
+      "5G spectrum auction",
+      "AGR dues",
+      "telecom tariff hike",
+      "FDI in telecom"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "ONGC",
+    "ticker": "ONGC",
+    "sector": "Oil & Gas",
+    "keywords": [
+      "ongc",
+      "oil and natural gas",
+      "oil india"
+    ],
+    "sensitivity": [
+      "crude oil prices",
+      "APM pricing",
+      "windfall tax",
+      "upstream exploration"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "BPCL",
+    "ticker": "BPCL",
+    "sector": "Oil Marketing",
+    "keywords": [
+      "bpcl",
+      "bharat petroleum",
+      "petrol price hike bpcl"
+    ],
+    "sensitivity": [
+      "crude oil prices",
+      "marketing margins",
+      "LPG subsidy",
+      "privatization"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "HPCL",
+    "ticker": "HPCL",
+    "sector": "Oil Marketing",
+    "keywords": [
+      "hpcl",
+      "hindustan petroleum",
+      "petrol price hpcl"
+    ],
+    "sensitivity": [
+      "crude oil prices",
+      "marketing margins",
+      "refinery expansion",
+      "LPG subsidy"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Indian Oil Corporation",
+    "ticker": "IOC",
+    "sector": "Oil Marketing",
+    "keywords": [
+      "ioc",
+      "indian oil",
+      "indane gas",
+      "iocl"
+    ],
+    "sensitivity": [
+      "crude oil prices",
+      "marketing margins",
+      "fuel price revision",
+      "LPG subsidy"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Coal India",
+    "ticker": "COALINDIA",
+    "sector": "Mining",
+    "keywords": [
+      "coal india",
+      "coal production india",
+      "coking coal",
+      "thermal coal"
+    ],
+    "sensitivity": [
+      "coal demand from power sector",
+      "e-auction prices",
+      "monsoon affecting mining",
+      "renewable transition"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "NTPC",
+    "ticker": "NTPC",
+    "sector": "Power & Utilities",
+    "keywords": [
+      "ntpc",
+      "national thermal power",
+      "ntpc renewable"
+    ],
+    "sensitivity": [
+      "coal prices",
+      "power demand",
+      "renewable capacity addition",
+      "tariff revision"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Power Grid Corporation",
+    "ticker": "POWERGRID",
+    "sector": "Power Transmission",
+    "keywords": [
+      "power grid",
+      "powergrid",
+      "power transmission india"
+    ],
+    "sensitivity": [
+      "power sector capex",
+      "tariff regulation",
+      "renewable energy integration"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "State Bank of India",
+    "ticker": "SBIN",
+    "sector": "Banking",
+    "keywords": [
+      "sbi",
+      "state bank of india",
+      "sbi bank",
+      "state bank"
+    ],
+    "sensitivity": [
+      "RBI rate changes",
+      "credit growth",
+      "NPA levels",
+      "PSB recap",
+      "government deposits"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "HDFC Bank",
+    "ticker": "HDFCBANK",
+    "sector": "Banking",
+    "keywords": [
+      "hdfc bank",
+      "hdfcbank",
+      "hdfc merger"
+    ],
+    "sensitivity": [
+      "RBI rate changes",
+      "credit growth",
+      "NIM margins",
+      "CASA ratio",
+      "retail loan demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "ICICI Bank",
+    "ticker": "ICICIBANK",
+    "sector": "Banking",
+    "keywords": [
+      "icici bank",
+      "icicibank",
+      "icici"
+    ],
+    "sensitivity": [
+      "RBI rate changes",
+      "credit growth",
+      "NIM",
+      "retail banking",
+      "insurance arm"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Axis Bank",
+    "ticker": "AXISBANK",
+    "sector": "Banking",
+    "keywords": [
+      "axis bank",
+      "axisbank"
+    ],
+    "sensitivity": [
+      "RBI rate changes",
+      "credit growth",
+      "NPA",
+      "Citi India acquisition"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Kotak Mahindra Bank",
+    "ticker": "KOTAKBANK",
+    "sector": "Banking",
+    "keywords": [
+      "kotak",
+      "kotak bank",
+      "kotak mahindra bank"
+    ],
+    "sensitivity": [
+      "RBI rate changes",
+      "credit growth",
+      "NIM",
+      "fintech competition"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Infosys",
+    "ticker": "INFY",
+    "sector": "IT Services",
+    "keywords": [
+      "infosys",
+      "infy",
+      "infosys attrition",
+      "infosys revenue guidance"
+    ],
+    "sensitivity": [
+      "USD/INR",
+      "US recession",
+      "tech spending cuts",
+      "attrition",
+      "deal wins"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Dr Reddy's Laboratories",
+    "ticker": "DRREDDY",
+    "sector": "Pharmaceuticals",
+    "keywords": [
+      "dr reddy",
+      "drreddy",
+      "dr reddy's",
+      "generic drugs reddy"
+    ],
+    "sensitivity": [
+      "USFDA inspections",
+      "generic drug pricing in US",
+      "USD/INR",
+      "patent cliffs"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Sun Pharmaceutical",
+    "ticker": "SUNPHARMA",
+    "sector": "Pharmaceuticals",
+    "keywords": [
+      "sun pharma",
+      "sunpharma",
+      "sun pharmaceutical"
+    ],
+    "sensitivity": [
+      "USFDA approvals",
+      "specialty pharma US",
+      "USD/INR",
+      "branded generics India"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Cipla",
+    "ticker": "CIPLA",
+    "sector": "Pharmaceuticals",
+    "keywords": [
+      "cipla",
+      "cipla pharma",
+      "respiratory drugs cipla"
+    ],
+    "sensitivity": [
+      "USFDA",
+      "HIV drugs",
+      "inhaler market",
+      "US generic pricing"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Maruti Suzuki",
+    "ticker": "MARUTI",
+    "sector": "Automobile",
+    "keywords": [
+      "maruti",
+      "maruti suzuki",
+      "suzuki india",
+      "maruti sales",
+      "alto swift baleno"
+    ],
+    "sensitivity": [
+      "fuel prices",
+      "semiconductor supply",
+      "passenger vehicle demand",
+      "monsoon rural income",
+      "EV disruption"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Bajaj Auto",
+    "ticker": "BAJAJ-AUTO",
+    "sector": "Automobile",
+    "keywords": [
+      "bajaj auto",
+      "bajaj two wheeler",
+      "bajaj pulsar",
+      "bajaj motorcycle"
+    ],
+    "sensitivity": [
+      "two-wheeler demand",
+      "rural income",
+      "fuel prices",
+      "EV two-wheelers",
+      "export markets"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Hero MotoCorp",
+    "ticker": "HEROMOTOCO",
+    "sector": "Automobile",
+    "keywords": [
+      "hero moto",
+      "hero motocorp",
+      "hero motorcycle",
+      "hero two wheeler"
+    ],
+    "sensitivity": [
+      "rural income",
+      "monsoon",
+      "fuel prices",
+      "two-wheeler EV competition"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Asian Paints",
+    "ticker": "ASIANPAINT",
+    "sector": "Paints",
+    "keywords": [
+      "asian paints",
+      "paint company",
+      "decorative paints india"
+    ],
+    "sensitivity": [
+      "crude oil prices",
+      "real estate activity",
+      "new competition birla opus",
+      "housing demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Pidilite Industries",
+    "ticker": "PIDILITIND",
+    "sector": "Specialty Chemicals",
+    "keywords": [
+      "pidilite",
+      "fevicol",
+      "m-seal",
+      "dr fixit"
+    ],
+    "sensitivity": [
+      "crude oil prices",
+      "construction activity",
+      "real estate demand",
+      "VAM prices"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Divi's Laboratories",
+    "ticker": "DIVISLAB",
+    "sector": "Pharmaceuticals",
+    "keywords": [
+      "divis",
+      "divi's lab",
+      "divi's laboratories",
+      "api manufacturer"
+    ],
+    "sensitivity": [
+      "USFDA",
+      "API pricing",
+      "China API competition",
+      "USD/INR"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Larsen & Toubro",
+    "ticker": "LT",
+    "sector": "Infrastructure & Engineering",
+    "keywords": [
+      "l&t",
+      "larsen toubro",
+      "l&t construction",
+      "l&t order book",
+      "larsen and toubro"
+    ],
+    "sensitivity": [
+      "government capex",
+      "defense orders",
+      "infrastructure budget",
+      "Middle East projects"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "BHEL",
+    "ticker": "BHEL",
+    "sector": "Capital Goods",
+    "keywords": [
+      "bhel",
+      "bharat heavy electricals",
+      "power plant equipment"
+    ],
+    "sensitivity": [
+      "power sector capex",
+      "thermal power orders",
+      "government PSU capex",
+      "renewable equipment"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "ITC",
+    "ticker": "ITC",
+    "sector": "FMCG / Cigarettes",
+    "keywords": [
+      "itc",
+      "itc cigarettes",
+      "itc hotels",
+      "itc agri",
+      "itc fmcg"
+    ],
+    "sensitivity": [
+      "cigarette tax hike",
+      "FMCG rural demand",
+      "GST on tobacco",
+      "hotel industry"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "HCL Technologies",
+    "ticker": "HCLTECH",
+    "sector": "IT Services",
+    "keywords": [
+      "hcl tech",
+      "hcltech",
+      "hcl technologies",
+      "hcl software"
+    ],
+    "sensitivity": [
+      "USD/INR",
+      "US tech spending",
+      "IT deal wins",
+      "attrition"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Bajaj Finance",
+    "ticker": "BAJFINANCE",
+    "sector": "NBFC",
+    "keywords": [
+      "bajaj finance",
+      "bajaj finserv",
+      "bfl",
+      "bajaj financial"
+    ],
+    "sensitivity": [
+      "RBI rate changes",
+      "consumer credit growth",
+      "NPA in retail loans"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Punjab National Bank",
+    "ticker": "PNB",
+    "sector": "Banking",
+    "keywords": [
+      "pnb",
+      "punjab national bank"
+    ],
+    "sensitivity": [
+      "PSB recapitalization",
+      "NPA resolution",
+      "credit growth"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Bank of Baroda",
+    "ticker": "BANKBARODA",
+    "sector": "Banking",
+    "keywords": [
+      "bank of baroda",
+      "bob bank"
+    ],
+    "sensitivity": [
+      "PSB performance",
+      "credit growth",
+      "NPA"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Zomato",
+    "ticker": "ZOMATO",
+    "sector": "Food Tech / Consumer Internet",
+    "keywords": [
+      "zomato",
+      "blinkit",
+      "food delivery india",
+      "quick commerce"
+    ],
+    "sensitivity": [
+      "food delivery regulations",
+      "quick commerce competition",
+      "gig worker policy"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Paytm",
+    "ticker": "PAYTM",
+    "sector": "Fintech",
+    "keywords": [
+      "paytm",
+      "one97 communications",
+      "paytm payments bank"
+    ],
+    "sensitivity": [
+      "RBI fintech regulation",
+      "UPI policy",
+      "digital payments competition"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Havells India",
+    "ticker": "HAVELLS",
+    "sector": "Consumer Durables / Electricals",
+    "keywords": [
+      "havells",
+      "lloyd ac",
+      "havells electrical"
+    ],
+    "sensitivity": [
+      "real estate activity",
+      "copper prices",
+      "consumer durables demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Eicher Motors",
+    "ticker": "EICHERMOT",
+    "sector": "Automobile",
+    "keywords": [
+      "eicher motors",
+      "royal enfield",
+      "re motorcycle",
+      "eicher"
+    ],
+    "sensitivity": [
+      "premium two-wheeler demand",
+      "export markets",
+      "EV disruption"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "JSW Steel",
+    "ticker": "JSWSTEEL",
+    "sector": "Steel",
+    "keywords": [
+      "jsw steel",
+      "jsw group",
+      "jsw",
+      "jindal steel"
+    ],
+    "sensitivity": [
+      "steel prices",
+      "iron ore prices",
+      "China dumping",
+      "infrastructure demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "LTIMindtree",
+    "ticker": "LTIM",
+    "sector": "IT Services",
+    "keywords": [
+      "ltimindtree",
+      "ltim",
+      "mindtree",
+      "lti",
+      "lnt infotech"
+    ],
+    "sensitivity": [
+      "USD/INR",
+      "US tech spending",
+      "IT deal wins"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Indian Railway Finance Corporation",
+    "ticker": "IRFC",
+    "sector": "NBFC / PSU Finance",
+    "keywords": [
+      "irfc",
+      "indian railway finance",
+      "railway finance corporation"
+    ],
+    "sensitivity": [
+      "government infrastructure spending",
+      "railway capex",
+      "RBI rates"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Persistent Systems",
+    "ticker": "PERSISTENT",
+    "sector": "IT Services",
+    "keywords": [
+      "persistent systems",
+      "persistent",
+      "persistent software"
+    ],
+    "sensitivity": [
+      "USD/INR",
+      "US tech spending",
+      "deal wins"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Mphasis",
+    "ticker": "MPHASIS",
+    "sector": "IT Services",
+    "keywords": [
+      "mphasis",
+      "mphasis it"
+    ],
+    "sensitivity": [
+      "USD/INR",
+      "BFS sector spending",
+      "US recession"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Vedanta",
+    "ticker": "VEDL",
+    "sector": "Mining & Metals",
+    "keywords": [
+      "vedanta",
+      "vedl",
+      "anil agarwal",
+      "cairn india",
+      "vedanta resources"
+    ],
+    "sensitivity": [
+      "zinc prices",
+      "aluminium prices",
+      "oil prices cairn",
+      "demerger plans"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "IndusInd Bank",
+    "ticker": "INDUSINDBK",
+    "sector": "Banking",
+    "keywords": [
+      "indusind bank",
+      "indusind",
+      "induslnd"
+    ],
+    "sensitivity": [
+      "RBI rate changes",
+      "microfinance NPA",
+      "vehicle finance stress"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Wipro",
+    "ticker": "WIPRO",
+    "sector": "IT Services",
+    "keywords": [
+      "wipro",
+      "wipro it",
+      "wipro revenue",
+      "wipro limited"
+    ],
+    "sensitivity": [
+      "USD/INR",
+      "US recession",
+      "IT spending",
+      "BPO demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "IndiGo",
+    "ticker": "INDIGO",
+    "sector": "Aviation",
+    "keywords": [
+      "indigo",
+      "interglobe aviation",
+      "indigo airlines",
+      "indigo flight"
+    ],
+    "sensitivity": [
+      "ATF prices",
+      "crude oil",
+      "passenger traffic",
+      "rupee depreciation",
+      "airport charges"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "SpiceJet",
+    "ticker": "SPICEJET",
+    "sector": "Aviation",
+    "keywords": [
+      "spicejet",
+      "spice jet",
+      "spicejet airlines"
+    ],
+    "sensitivity": [
+      "ATF prices",
+      "debt restructuring",
+      "DGCA orders",
+      "crude oil",
+      "lessor disputes"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Bharti Airtel",
+    "ticker": "BHARTIARTL",
+    "sector": "Telecom",
+    "keywords": [
+      "airtel",
+      "bharti airtel",
+      "airtel india",
+      "airtel 5g",
+      "airtel broadband",
+      "airtel africa"
+    ],
+    "sensitivity": [
+      "5G capex",
+      "ARPU growth",
+      "spectrum auction",
+      "telecom tariff hike",
+      "competition vi"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Indus Towers",
+    "ticker": "INDUSTOWER",
+    "sector": "Telecom Infrastructure",
+    "keywords": [
+      "indus towers",
+      "indus tower",
+      "telecom tower india"
+    ],
+    "sensitivity": [
+      "tenancy ratio",
+      "Vi dues",
+      "5G rollout",
+      "tower industry consolidation"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Hindustan Unilever",
+    "ticker": "HINDUNILVR",
+    "sector": "FMCG",
+    "keywords": [
+      "hindustan unilever",
+      "hul",
+      "dove",
+      "rin",
+      "lux",
+      "surf excel",
+      "lifebuoy",
+      "knorr",
+      "kwality walls",
+      "unilever india"
+    ],
+    "sensitivity": [
+      "rural demand",
+      "palm oil prices",
+      "crude derivatives",
+      "monsoon",
+      "GST on FMCG"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Nestle India",
+    "ticker": "NESTLEIND",
+    "sector": "FMCG",
+    "keywords": [
+      "nestle india",
+      "nestle",
+      "maggi",
+      "munch chocolate",
+      "kitkat india",
+      "nescafe india"
+    ],
+    "sensitivity": [
+      "commodity inflation",
+      "wheat prices",
+      "rural penetration",
+      "packaged food demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Britannia Industries",
+    "ticker": "BRITANNIA",
+    "sector": "FMCG",
+    "keywords": [
+      "britannia",
+      "britannia biscuits",
+      "good day biscuit",
+      "marie gold",
+      "britannia industries"
+    ],
+    "sensitivity": [
+      "wheat prices",
+      "palm oil",
+      "rural consumption",
+      "packaging costs"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Dabur India",
+    "ticker": "DABUR",
+    "sector": "FMCG",
+    "keywords": [
+      "dabur",
+      "dabur india",
+      "dabur honey",
+      "real juice dabur",
+      "dabur chyawanprash",
+      "vatika dabur"
+    ],
+    "sensitivity": [
+      "rural demand",
+      "herbal/ayurveda trend",
+      "monsoon",
+      "raw material costs"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Marico",
+    "ticker": "MARICO",
+    "sector": "FMCG",
+    "keywords": [
+      "marico",
+      "parachute coconut oil",
+      "saffola oil",
+      "set wet marico"
+    ],
+    "sensitivity": [
+      "copra prices",
+      "coconut oil",
+      "rural demand",
+      "Bangladesh operations"
+    ]
+  },
+  {
+    "group": "Godrej",
+    "company": "Godrej Consumer Products",
+    "ticker": "GODREJCP",
+    "sector": "FMCG",
+    "keywords": [
+      "godrej consumer",
+      "godrej cp",
+      "gcpl",
+      "godrej hair colour",
+      "cinthol",
+      "hit insecticide"
+    ],
+    "sensitivity": [
+      "palm oil",
+      "Africa business",
+      "Indonesia operations",
+      "rural demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Colgate-Palmolive India",
+    "ticker": "COLPAL",
+    "sector": "FMCG",
+    "keywords": [
+      "colgate",
+      "colgate palmolive",
+      "colgate toothpaste",
+      "palmolive india"
+    ],
+    "sensitivity": [
+      "rural penetration",
+      "premium oral care",
+      "competitive intensity",
+      "raw material costs"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Emami",
+    "ticker": "EMAMILTD",
+    "sector": "FMCG",
+    "keywords": [
+      "emami",
+      "emami ltd",
+      "boroplus",
+      "fair and handsome",
+      "zandu",
+      "emami fmcg"
+    ],
+    "sensitivity": [
+      "rural demand",
+      "menthol prices",
+      "raw materials",
+      "winter seasonality"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Berger Paints",
+    "ticker": "BERGEPAINT",
+    "sector": "Paints",
+    "keywords": [
+      "berger paints",
+      "berger",
+      "berger paint india"
+    ],
+    "sensitivity": [
+      "crude oil prices",
+      "titanium dioxide",
+      "real estate activity",
+      "housing demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Kansai Nerolac",
+    "ticker": "KANSAINER",
+    "sector": "Paints",
+    "keywords": [
+      "kansai nerolac",
+      "nerolac paints",
+      "nerolac"
+    ],
+    "sensitivity": [
+      "crude oil",
+      "auto OEM demand",
+      "real estate",
+      "TiO2 prices"
+    ]
+  },
+  {
+    "group": "Bajaj",
+    "company": "Bajaj Finserv",
+    "ticker": "BAJAJFINSV",
+    "sector": "Financial Services",
+    "keywords": [
+      "bajaj finserv",
+      "bajaj financial services",
+      "bajaj allianz",
+      "bajaj insurance"
+    ],
+    "sensitivity": [
+      "RBI rates",
+      "insurance penetration",
+      "health insurance demand",
+      "consumer credit"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "SBI Life Insurance",
+    "ticker": "SBILIFE",
+    "sector": "Life Insurance",
+    "keywords": [
+      "sbi life",
+      "sbi life insurance",
+      "sbi life ipo"
+    ],
+    "sensitivity": [
+      "IRDAI regulation",
+      "bancassurance",
+      "VNB margins",
+      "persistency ratio"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "HDFC Life Insurance",
+    "ticker": "HDFCLIFE",
+    "sector": "Life Insurance",
+    "keywords": [
+      "hdfc life",
+      "hdfc life insurance",
+      "hdfc standard life"
+    ],
+    "sensitivity": [
+      "IRDAI regulation",
+      "bancassurance",
+      "interest rates",
+      "ULIPs"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "ICICI Prudential Life",
+    "ticker": "ICICIPRULI",
+    "sector": "Life Insurance",
+    "keywords": [
+      "icici prudential life",
+      "icici pru life",
+      "icici life insurance"
+    ],
+    "sensitivity": [
+      "IRDAI",
+      "equity market performance",
+      "VNB margins",
+      "insurance penetration"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "LIC of India",
+    "ticker": "LICI",
+    "sector": "Life Insurance",
+    "keywords": [
+      "lic",
+      "life insurance corporation",
+      "lic india",
+      "lic policy",
+      "lic ipo"
+    ],
+    "sensitivity": [
+      "equity market performance",
+      "government policy",
+      "surrender value norms",
+      "new business premium"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Star Health Insurance",
+    "ticker": "STARHEALTH",
+    "sector": "Health Insurance",
+    "keywords": [
+      "star health",
+      "star health insurance",
+      "star health and allied"
+    ],
+    "sensitivity": [
+      "claims ratio",
+      "IRDAI regulation",
+      "health inflation",
+      "hospital tie-ups"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "General Insurance Corporation",
+    "ticker": "GICRE",
+    "sector": "Reinsurance",
+    "keywords": [
+      "gic re",
+      "general insurance corporation",
+      "gic reinsurance"
+    ],
+    "sensitivity": [
+      "natural catastrophe losses",
+      "reinsurance pricing",
+      "climate risk",
+      "govt business"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Shriram Finance",
+    "ticker": "SHRIRAMFIN",
+    "sector": "NBFC",
+    "keywords": [
+      "shriram finance",
+      "shriram transport",
+      "shriram city union",
+      "shriram group finance"
+    ],
+    "sensitivity": [
+      "used vehicle demand",
+      "RBI rates",
+      "truck finance",
+      "rural credit",
+      "NPA in CV segment"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Cholamandalam Investment",
+    "ticker": "CHOLAFIN",
+    "sector": "NBFC",
+    "keywords": [
+      "cholamandalam",
+      "chola finance",
+      "cholamandalam investment",
+      "chola"
+    ],
+    "sensitivity": [
+      "vehicle finance",
+      "RBI rates",
+      "home loan demand",
+      "rural credit"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Muthoot Finance",
+    "ticker": "MUTHOOTFIN",
+    "sector": "NBFC / Gold Finance",
+    "keywords": [
+      "muthoot finance",
+      "muthoot gold loan",
+      "muthoot fincorp"
+    ],
+    "sensitivity": [
+      "gold prices",
+      "RBI regulation on gold loans",
+      "rural credit demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Hindustan Aeronautics",
+    "ticker": "HAL",
+    "sector": "Defence & Aerospace",
+    "keywords": [
+      "hal",
+      "hindustan aeronautics",
+      "hal aircraft",
+      "hal tejas",
+      "hal helicopter"
+    ],
+    "sensitivity": [
+      "defence budget",
+      "Tejas order book",
+      "helicopter procurement",
+      "export potential",
+      "atmanirbhar defence"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Bharat Electronics",
+    "ticker": "BEL",
+    "sector": "Defence Electronics",
+    "keywords": [
+      "bel",
+      "bharat electronics",
+      "bharat electronics limited",
+      "defence electronics india"
+    ],
+    "sensitivity": [
+      "defence capex",
+      "Make in India defence",
+      "radar and sonar orders",
+      "export orders"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Bharat Dynamics",
+    "ticker": "BDL",
+    "sector": "Defence",
+    "keywords": [
+      "bharat dynamics",
+      "bdl",
+      "missile defence india",
+      "bharat dynamics limited"
+    ],
+    "sensitivity": [
+      "missile procurement",
+      "defence exports",
+      "DRDO transfers",
+      "navy contracts"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Mazagon Dock",
+    "ticker": "MAZDOCK",
+    "sector": "Defence Shipbuilding",
+    "keywords": [
+      "mazagon dock",
+      "mazagon dock shipbuilders",
+      "mdl",
+      "submarine india"
+    ],
+    "sensitivity": [
+      "navy orders",
+      "submarine contract",
+      "shipbuilding exports",
+      "defence capex"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "SAIL",
+    "ticker": "SAIL",
+    "sector": "Steel",
+    "keywords": [
+      "sail",
+      "steel authority of india",
+      "sail steel",
+      "sail bokaro",
+      "sail bhilai"
+    ],
+    "sensitivity": [
+      "steel prices",
+      "iron ore costs",
+      "infrastructure demand",
+      "govt capex",
+      "China competition"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "NMDC",
+    "ticker": "NMDC",
+    "sector": "Mining",
+    "keywords": [
+      "nmdc",
+      "national mineral development",
+      "nmdc iron ore",
+      "nmdc steel"
+    ],
+    "sensitivity": [
+      "iron ore prices",
+      "steel demand",
+      "royalty policy",
+      "Chhattisgarh mining"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "IRCTC",
+    "ticker": "IRCTC",
+    "sector": "Travel & Tourism / PSU",
+    "keywords": [
+      "irctc",
+      "indian railway catering",
+      "irctc ticket",
+      "irctc rail",
+      "irctc tourism"
+    ],
+    "sensitivity": [
+      "railway passenger traffic",
+      "monopoly on ticketing",
+      "surcharge policy",
+      "travel demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "RVNL",
+    "ticker": "RVNL",
+    "sector": "Railway Infrastructure",
+    "keywords": [
+      "rvnl",
+      "rail vikas nigam",
+      "railway infrastructure construction"
+    ],
+    "sensitivity": [
+      "railway capex",
+      "govt spending",
+      "order book",
+      "PSU valuation"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "CONCOR",
+    "ticker": "CONCOR",
+    "sector": "Logistics",
+    "keywords": [
+      "concor",
+      "container corporation",
+      "container corporation of india",
+      "rail freight concor"
+    ],
+    "sensitivity": [
+      "trade volumes",
+      "rail freight policy",
+      "privatization",
+      "logistics costs"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "IREDA",
+    "ticker": "IREDA",
+    "sector": "Green Finance / PSU NBFC",
+    "keywords": [
+      "ireda",
+      "indian renewable energy development",
+      "ireda green bond"
+    ],
+    "sensitivity": [
+      "renewable energy policy",
+      "green financing",
+      "solar and wind capex",
+      "RBI rates"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Lupin",
+    "ticker": "LUPIN",
+    "sector": "Pharmaceuticals",
+    "keywords": [
+      "lupin",
+      "lupin pharma",
+      "lupin limited",
+      "lupin generics"
+    ],
+    "sensitivity": [
+      "USFDA inspections",
+      "US generic pricing",
+      "USD/INR",
+      "complex generics pipeline"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Aurobindo Pharma",
+    "ticker": "AUROPHARMA",
+    "sector": "Pharmaceuticals",
+    "keywords": [
+      "aurobindo",
+      "aurobindo pharma",
+      "auro pharma"
+    ],
+    "sensitivity": [
+      "USFDA",
+      "US generics",
+      "API manufacturing",
+      "USD/INR"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Torrent Pharmaceuticals",
+    "ticker": "TORNTPHARM",
+    "sector": "Pharmaceuticals",
+    "keywords": [
+      "torrent pharma",
+      "torrent pharmaceuticals",
+      "torrent drugs"
+    ],
+    "sensitivity": [
+      "branded generics India",
+      "Germany operations",
+      "USFDA",
+      "chronic therapy segments"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Ipca Laboratories",
+    "ticker": "IPCALAB",
+    "sector": "Pharmaceuticals",
+    "keywords": [
+      "ipca",
+      "ipca labs",
+      "ipca laboratories"
+    ],
+    "sensitivity": [
+      "USFDA resolution",
+      "API segment",
+      "antimalarials",
+      "export markets"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Alkem Laboratories",
+    "ticker": "ALKEM",
+    "sector": "Pharmaceuticals",
+    "keywords": [
+      "alkem",
+      "alkem laboratories",
+      "alkem pharma"
+    ],
+    "sensitivity": [
+      "domestic pharma growth",
+      "USFDA",
+      "acute therapy market",
+      "anti-infective drugs"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Yes Bank",
+    "ticker": "YESBANK",
+    "sector": "Banking",
+    "keywords": [
+      "yes bank",
+      "yesbank",
+      "yes bank revival"
+    ],
+    "sensitivity": [
+      "NPA recovery",
+      "credit growth",
+      "AT1 bonds",
+      "reconstruction plan"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Canara Bank",
+    "ticker": "CANARABANK",
+    "sector": "Banking",
+    "keywords": [
+      "canara bank",
+      "canara bank india"
+    ],
+    "sensitivity": [
+      "PSB performance",
+      "NPA resolution",
+      "credit growth",
+      "CASA ratio"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Federal Bank",
+    "ticker": "FEDERALBNK",
+    "sector": "Banking",
+    "keywords": [
+      "federal bank",
+      "federal bank india",
+      "federalbank"
+    ],
+    "sensitivity": [
+      "Kerala economy",
+      "NRI remittances",
+      "gold loans",
+      "RBI rates"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Bandhan Bank",
+    "ticker": "BANDHANBNK",
+    "sector": "Banking / Microfinance",
+    "keywords": [
+      "bandhan bank",
+      "bandhan financial",
+      "bandhan microfinance"
+    ],
+    "sensitivity": [
+      "microfinance NPA",
+      "West Bengal exposure",
+      "RBI regulation",
+      "rural credit stress"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "IDFC First Bank",
+    "ticker": "IDFCFIRSTB",
+    "sector": "Banking",
+    "keywords": [
+      "idfc first bank",
+      "idfc bank",
+      "idfcfirstb"
+    ],
+    "sensitivity": [
+      "retail banking transition",
+      "NIM expansion",
+      "microfinance stress",
+      "RBI rates"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "RBL Bank",
+    "ticker": "RBLBANK",
+    "sector": "Banking",
+    "keywords": [
+      "rbl bank",
+      "ratnakar bank",
+      "rbl banking"
+    ],
+    "sensitivity": [
+      "credit card NPA",
+      "retail loan stress",
+      "RBI scrutiny",
+      "credit growth"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "DLF",
+    "ticker": "DLF",
+    "sector": "Real Estate",
+    "keywords": [
+      "dlf",
+      "dlf real estate",
+      "dlf limited",
+      "dlf housing",
+      "dlf commercial"
+    ],
+    "sensitivity": [
+      "housing demand",
+      "RBI rates",
+      "luxury real estate",
+      "office rental market",
+      "RERA"
+    ]
+  },
+  {
+    "group": "Godrej",
+    "company": "Godrej Properties",
+    "ticker": "GODREJPROP",
+    "sector": "Real Estate",
+    "keywords": [
+      "godrej properties",
+      "godrej realty",
+      "godrej homes",
+      "godrej property"
+    ],
+    "sensitivity": [
+      "housing demand",
+      "land bank",
+      "interest rates",
+      "RERA compliance",
+      "luxury segment"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Prestige Estates",
+    "ticker": "PRESTIGE",
+    "sector": "Real Estate",
+    "keywords": [
+      "prestige estates",
+      "prestige group",
+      "prestige real estate"
+    ],
+    "sensitivity": [
+      "South India housing market",
+      "commercial real estate",
+      "RBI rates",
+      "construction costs"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Macrotech Developers (Lodha)",
+    "ticker": "LODHA",
+    "sector": "Real Estate",
+    "keywords": [
+      "lodha",
+      "macrotech",
+      "lodha developers",
+      "lodha real estate",
+      "lodha group"
+    ],
+    "sensitivity": [
+      "Mumbai real estate",
+      "affordable housing",
+      "interest rates",
+      "construction material costs"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Brigade Enterprises",
+    "ticker": "BRIGADE",
+    "sector": "Real Estate",
+    "keywords": [
+      "brigade enterprises",
+      "brigade group",
+      "brigade realty"
+    ],
+    "sensitivity": [
+      "Bangalore real estate",
+      "office leasing",
+      "housing demand South India",
+      "RBI rates"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Shree Cement",
+    "ticker": "SHREECEM",
+    "sector": "Cement",
+    "keywords": [
+      "shree cement",
+      "shree cement limited",
+      "bangur cement"
+    ],
+    "sensitivity": [
+      "infrastructure spending",
+      "housing demand",
+      "coal/petcoke prices",
+      "freight costs"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "The Ramco Cements",
+    "ticker": "RAMCOCEM",
+    "sector": "Cement",
+    "keywords": [
+      "ramco cement",
+      "ramco cements",
+      "ramco industries"
+    ],
+    "sensitivity": [
+      "South India construction",
+      "coal prices",
+      "logistics",
+      "capacity utilisation"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Motherson Sumi Wiring",
+    "ticker": "MSUMI",
+    "sector": "Auto Components",
+    "keywords": [
+      "motherson sumi",
+      "motherson",
+      "samvardhana motherson",
+      "smi"
+    ],
+    "sensitivity": [
+      "auto OEM production",
+      "global auto cycle",
+      "EV wiring harness",
+      "European operations"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Bosch India",
+    "ticker": "BOSCHLTD",
+    "sector": "Auto Components",
+    "keywords": [
+      "bosch india",
+      "bosch limited",
+      "bosch auto india"
+    ],
+    "sensitivity": [
+      "ICE vs EV transition",
+      "auto production volumes",
+      "diesel vehicle demand",
+      "global Bosch strategy"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "MRF",
+    "ticker": "MRF",
+    "sector": "Tyres",
+    "keywords": [
+      "mrf",
+      "mrf tyres",
+      "mrf tyre",
+      "madras rubber factory"
+    ],
+    "sensitivity": [
+      "natural rubber prices",
+      "crude oil",
+      "vehicle sales",
+      "replacement tyre demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Apollo Tyres",
+    "ticker": "APOLLOTYRE",
+    "sector": "Tyres",
+    "keywords": [
+      "apollo tyres",
+      "apollo tyre",
+      "apollo rubber"
+    ],
+    "sensitivity": [
+      "natural rubber prices",
+      "crude oil",
+      "Europe operations",
+      "truck tyre demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Balkrishna Industries",
+    "ticker": "BALKRISIND",
+    "sector": "Tyres (Off-Highway)",
+    "keywords": [
+      "balkrishna industries",
+      "bkt tyres",
+      "bkt agri tyre",
+      "off highway tyre"
+    ],
+    "sensitivity": [
+      "natural rubber",
+      "global agri equipment demand",
+      "USD/INR",
+      "Europe revenue"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Ashok Leyland",
+    "ticker": "ASHOKLEY",
+    "sector": "Commercial Vehicles",
+    "keywords": [
+      "ashok leyland",
+      "ashok leyland trucks",
+      "hinduja truck"
+    ],
+    "sensitivity": [
+      "CV cycle",
+      "infrastructure spending",
+      "freight rates",
+      "bus procurement",
+      "EV CV"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Avenue Supermarts (DMart)",
+    "ticker": "DMART",
+    "sector": "Retail",
+    "keywords": [
+      "dmart",
+      "avenue supermarts",
+      "dmart retail",
+      "d-mart"
+    ],
+    "sensitivity": [
+      "consumer spending",
+      "food inflation",
+      "store expansion",
+      "quick commerce competition"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Nykaa",
+    "ticker": "NYKAA",
+    "sector": "E-Commerce / Beauty",
+    "keywords": [
+      "nykaa",
+      "fsn ecommerce",
+      "nykaa beauty",
+      "nykaa fashion"
+    ],
+    "sensitivity": [
+      "beauty market growth",
+      "quick commerce",
+      "ESOP dilution",
+      "discretionary spending"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "PB Fintech (PolicyBazaar)",
+    "ticker": "POLICYBZR",
+    "sector": "Fintech / Insurance Aggregator",
+    "keywords": [
+      "policybazaar",
+      "pb fintech",
+      "paisabazaar",
+      "policy bazaar"
+    ],
+    "sensitivity": [
+      "insurance penetration",
+      "digital insurance",
+      "IRDAI regulation",
+      "credit aggregation"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Swiggy",
+    "ticker": "SWIGGY",
+    "sector": "Food Tech",
+    "keywords": [
+      "swiggy",
+      "swiggy instamart",
+      "bundl technologies",
+      "swiggy delivery"
+    ],
+    "sensitivity": [
+      "quick commerce war",
+      "food delivery market",
+      "gig worker regulation",
+      "profitability path"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Ola Electric",
+    "ticker": "OLAELEC",
+    "sector": "EV / Automobile",
+    "keywords": [
+      "ola electric",
+      "ola scooter",
+      "ola ev",
+      "bhavish aggarwal ola"
+    ],
+    "sensitivity": [
+      "EV subsidy policy",
+      "battery prices",
+      "FAME scheme",
+      "two-wheeler EV competition"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Hindustan Zinc",
+    "ticker": "HINDZINC",
+    "sector": "Zinc / Mining",
+    "keywords": [
+      "hindustan zinc",
+      "hindustan zinc limited",
+      "hzl",
+      "zinc india"
+    ],
+    "sensitivity": [
+      "zinc LME prices",
+      "silver prices",
+      "Vedanta stake",
+      "mining royalty"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "National Aluminium Company",
+    "ticker": "NATIONALUM",
+    "sector": "Aluminium",
+    "keywords": [
+      "nalco",
+      "national aluminium",
+      "national aluminium company"
+    ],
+    "sensitivity": [
+      "aluminium LME",
+      "coal prices",
+      "power costs",
+      "China aluminium output"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "ABB India",
+    "ticker": "ABB",
+    "sector": "Capital Goods / Electrification",
+    "keywords": [
+      "abb india",
+      "abb limited india",
+      "abb electrification"
+    ],
+    "sensitivity": [
+      "data centre capex",
+      "renewable energy electrification",
+      "industrial automation",
+      "power capex"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Siemens India",
+    "ticker": "SIEMENS",
+    "sector": "Capital Goods / Engineering",
+    "keywords": [
+      "siemens india",
+      "siemens limited india"
+    ],
+    "sensitivity": [
+      "infrastructure capex",
+      "smart cities",
+      "railway electrification",
+      "industrial orders"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "CG Power & Industrial",
+    "ticker": "CGPOWER",
+    "sector": "Capital Goods / Power Equipment",
+    "keywords": [
+      "cg power",
+      "cg power and industrial",
+      "crompton greaves power"
+    ],
+    "sensitivity": [
+      "transformer demand",
+      "power sector capex",
+      "data centre growth",
+      "renewable energy"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Thermax",
+    "ticker": "THERMAX",
+    "sector": "Capital Goods / Energy",
+    "keywords": [
+      "thermax",
+      "thermax limited",
+      "thermax boiler"
+    ],
+    "sensitivity": [
+      "industrial capex",
+      "energy efficiency orders",
+      "chemicals industry",
+      "government spending"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "SRF Limited",
+    "ticker": "SRF",
+    "sector": "Specialty Chemicals",
+    "keywords": [
+      "srf",
+      "srf limited",
+      "srf chemicals",
+      "srf fluorochemicals"
+    ],
+    "sensitivity": [
+      "agrochemical demand",
+      "fluorochemical regulations",
+      "refrigerant prices",
+      "export demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Navin Fluorine",
+    "ticker": "NAVINFLUOR",
+    "sector": "Specialty Chemicals",
+    "keywords": [
+      "navin fluorine",
+      "navin fluorine international",
+      "nfil"
+    ],
+    "sensitivity": [
+      "fluorochemicals demand",
+      "CDMO growth",
+      "agrochemical clients",
+      "global supply chain"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Deepak Nitrite",
+    "ticker": "DEEPAKNTR",
+    "sector": "Specialty Chemicals",
+    "keywords": [
+      "deepak nitrite",
+      "deepak nitrite limited",
+      "deepak phenolics"
+    ],
+    "sensitivity": [
+      "phenol prices",
+      "China chemical competition",
+      "downstream demand",
+      "petrochemical cycle"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Oil India",
+    "ticker": "OIL",
+    "sector": "Oil & Gas",
+    "keywords": [
+      "oil india",
+      "oil india limited",
+      "oil india ongc"
+    ],
+    "sensitivity": [
+      "crude oil prices",
+      "upstream exploration",
+      "APM pricing",
+      "windfall tax"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Indraprastha Gas",
+    "ticker": "IGL",
+    "sector": "City Gas Distribution",
+    "keywords": [
+      "indraprastha gas",
+      "igl",
+      "cng delhi",
+      "indraprastha gas limited"
+    ],
+    "sensitivity": [
+      "CNG prices",
+      "APM gas allocation",
+      "Delhi NCR vehicle traffic",
+      "natural gas prices"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Mahanagar Gas",
+    "ticker": "MGL",
+    "sector": "City Gas Distribution",
+    "keywords": [
+      "mahanagar gas",
+      "mgl",
+      "cng mumbai",
+      "mahanagar gas limited"
+    ],
+    "sensitivity": [
+      "CNG prices",
+      "APM gas allocation",
+      "Mumbai vehicle traffic",
+      "natural gas prices"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Gujarat State Petronet",
+    "ticker": "GSPL",
+    "sector": "Gas Transmission",
+    "keywords": [
+      "gspl",
+      "gujarat state petronet",
+      "gas pipeline gujarat"
+    ],
+    "sensitivity": [
+      "natural gas transmission volumes",
+      "GAIL competition",
+      "gas pricing policy"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Manappuram Finance",
+    "ticker": "MANAPPURAM",
+    "sector": "NBFC / Gold Finance",
+    "keywords": [
+      "manappuram",
+      "manappuram finance",
+      "manappuram gold loan"
+    ],
+    "sensitivity": [
+      "gold prices",
+      "RBI gold loan regulation",
+      "rural credit demand"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Lemon Tree Hotels",
+    "ticker": "LEMONTREE",
+    "sector": "Hospitality",
+    "keywords": [
+      "lemon tree",
+      "lemon tree hotels",
+      "lemontree hotels"
+    ],
+    "sensitivity": [
+      "hotel occupancy",
+      "domestic tourism",
+      "RevPAR growth",
+      "business travel"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Cochin Shipyard",
+    "ticker": "COCHINSHIP",
+    "sector": "Defence Shipbuilding",
+    "keywords": [
+      "cochin shipyard",
+      "csl",
+      "cochin shipyard limited",
+      "naval vessel cochin"
+    ],
+    "sensitivity": [
+      "navy orders",
+      "ship repair contracts",
+      "defence exports",
+      "capex"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Coromandel International",
+    "ticker": "COROMANDEL",
+    "sector": "Agrochemicals / Fertilisers",
+    "keywords": [
+      "coromandel international",
+      "coromandel",
+      "coromandel fertiliser",
+      "gromor"
+    ],
+    "sensitivity": [
+      "phosphate prices",
+      "monsoon",
+      "kharif sowing",
+      "fertiliser subsidy"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "PI Industries",
+    "ticker": "PIIND",
+    "sector": "Agrochemicals",
+    "keywords": [
+      "pi industries",
+      "pi industries limited",
+      "pi agro",
+      "pi csm"
+    ],
+    "sensitivity": [
+      "global crop protection demand",
+      "CSM exports",
+      "kharif sowing",
+      "monsoon"
+    ]
+  },
+  {
+    "group": "Standalone",
+    "company": "Dixon Technologies",
+    "ticker": "DIXON",
+    "sector": "Electronics Manufacturing (EMS)",
+    "keywords": [
+      "dixon technologies",
+      "dixon tech",
+      "dixon electronics"
+    ],
+    "sensitivity": [
+      "PLI electronics",
+      "smartphone production",
+      "import duty on electronics",
+      "OEM contracts"
+    ]
+  }
+]
