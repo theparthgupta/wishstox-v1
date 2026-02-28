@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WishStox — Indian News Mapped to Stocks</title>
+  <meta name="description" content="A daily brief mapping Indian business news to affected NSE stocks — including companies the headline never mentions. Free, no login." />
+  <meta property="og:title" content="WishStox — Indian News Mapped to Stocks" />
+  <meta property="og:description" content="Every morning, 5–7 cards showing which stocks are affected by the day's biggest Indian news — and why." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-name">WishStox</span>
+        <span class="brand-tag">IN</span>
+      </div>
+      <p class="tagline">News your portfolio never saw coming</p>
+      <div class="last-updated" id="lastUpdated">
+        <span class="dot"></span>
+        <span id="lastUpdatedText">Loading…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="cards-meta" id="cardsMeta"></div>
+    <div class="cards-grid" id="cardsGrid">
+      <!-- Skeleton cards shown while loading -->
+      <div class="card skeleton"></div>
+      <div class="card skeleton"></div>
+      <div class="card skeleton"></div>
+      <div class="card skeleton"></div>
+    </div>
+
+    <!-- Empty state -->
+    <div class="empty-state" id="emptyState" style="display:none;">
+      <div class="empty-icon">📡</div>
+      <h2>Generating briefs…</h2>
+      <p>Our pipeline is fetching and analysing the latest news. This takes about 30 seconds on first load.</p>
+      <button class="retry-btn" onclick="loadBriefs()">Check again</button>
+    </div>
+
+    <!-- Error state -->
+    <div class="error-state" id="errorState" style="display:none;">
+      <div class="empty-icon">⚠️</div>
+      <h2>Couldn't load briefs</h2>
+      <p id="errorMessage">Something went wrong. Please try again in a moment.</p>
+      <button class="retry-btn" onclick="loadBriefs()">Retry</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-note">
+        Free. No login. Refreshed every 5 minutes.
+        Stock connections are identified by a knowledge graph + AI — not investment advice.
+      </p>
+      <p class="footer-disclaimer">
+        WishStox is for informational purposes only. Not SEBI registered. Not financial advice.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
