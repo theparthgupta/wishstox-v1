@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment variables — NEVER commit real keys
+.env
+
+# Runtime data — generated at runtime, not source code
+data/briefs/latest.json
+data/briefs/latest.tmp.json
+data/briefs/*.tmp.json
+data/briefs/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json
+data/seen/headlines.json
+
+# Windows artifacts
+nul
+Thumbs.db
+desktop.ini
+
+# macOS artifacts
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Claude internal
+.claude/
