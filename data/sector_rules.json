@@ -1,0 +1,521 @@
+[
+  {
+    "id": "crude_oil_rise",
+    "trigger_keywords": ["crude oil rise", "crude oil surge", "crude oil prices surge", "crude oil prices up", "crude prices rise", "brent crude rises", "oil prices jump", "oil prices up", "opec cuts", "opec production cut", "oil rally", "brent surges"],
+    "affected_tickers_negative": ["BPCL", "HPCL", "IOC", "INDIGO", "SPICEJET"],
+    "affected_tickers_positive": ["ONGC", "OIL"],
+    "explanation_context": "Rising crude increases input costs for oil marketing companies (BPCL, HPCL, IOC), compressing their margins. Upstream producers (ONGC) benefit from higher realizations."
+  },
+  {
+    "id": "crude_oil_fall",
+    "trigger_keywords": ["crude oil falls", "oil prices drop", "brent falls", "crude slumps", "opec increases production", "oil supply glut"],
+    "affected_tickers_negative": ["ONGC"],
+    "affected_tickers_positive": ["BPCL", "HPCL", "IOC", "INDIGO"],
+    "explanation_context": "Falling crude expands marketing margins for OMCs (BPCL, HPCL, IOC) and reduces input costs. Upstream producers (ONGC) see lower revenue."
+  },
+  {
+    "id": "rbi_rate_hike",
+    "trigger_keywords": ["rbi rate hike", "rbi raises rates", "repo rate hike", "rbi increases repo", "monetary tightening rbi", "rbi mpc hike"],
+    "affected_tickers_negative": ["HDFCBANK", "ICICIBANK", "AXISBANK", "SBIN", "KOTAKBANK", "M&MFIN", "ABCAPITAL", "MAHLIFE", "BRIGADE"],
+    "affected_tickers_positive": [],
+    "explanation_context": "Rate hikes raise borrowing costs, pressure housing demand and auto loans. Banks face NIM expansion short-term but loan demand slows. NBFCs and real estate see headwinds."
+  },
+  {
+    "id": "rbi_rate_cut",
+    "trigger_keywords": ["rbi rate cut", "rbi cuts repo", "repo rate cut", "rbi eases rates", "rbi reduces rates", "rbi monetary easing"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["HDFCBANK", "ICICIBANK", "AXISBANK", "SBIN", "KOTAKBANK", "MAHLIFE", "ULTRACEMCO", "TATAMOTORS", "MARUTI"],
+    "explanation_context": "Rate cuts reduce home loan and auto loan EMIs, stimulating demand for real estate and vehicles. Banks see improved credit offtake. Cement and auto benefit from construction and purchase activity."
+  },
+  {
+    "id": "usd_inr_depreciation",
+    "trigger_keywords": ["rupee falls", "rupee weakens", "inr depreciates", "dollar strengthens against rupee", "rupee hits low", "usd inr crosses"],
+    "affected_tickers_negative": ["BPCL", "HPCL", "IOC", "TATAMOTORS", "HINDALCO"],
+    "affected_tickers_positive": ["TCS", "INFY", "WIPRO", "TECHM", "TATAELXSI", "DRREDDY", "SUNPHARMA", "DIVISLAB"],
+    "explanation_context": "A weak rupee boosts IT and pharma export earnings in rupee terms. However, it raises import costs for oil companies and manufacturers using imported raw materials."
+  },
+  {
+    "id": "usd_inr_appreciation",
+    "trigger_keywords": ["rupee gains", "rupee strengthens", "inr appreciates", "rupee rises", "dollar weakens against rupee"],
+    "affected_tickers_negative": ["TCS", "INFY", "WIPRO", "TECHM", "DRREDDY", "SUNPHARMA"],
+    "affected_tickers_positive": ["BPCL", "HPCL", "IOC", "HINDALCO"],
+    "explanation_context": "A stronger rupee reduces the rupee value of IT and pharma foreign earnings, pressuring margins. It lowers import costs for oil and metal companies."
+  },
+  {
+    "id": "steel_price_rise",
+    "trigger_keywords": ["steel prices rise", "steel prices increase", "hot rolled coil prices", "hrc steel price up", "steel rally"],
+    "affected_tickers_negative": ["TATAMOTORS", "MARUTI", "BAJAJ-AUTO", "M&M", "TATAPOWER"],
+    "affected_tickers_positive": ["TATASTEEL", "JSWSTEEL", "SAIL"],
+    "explanation_context": "Higher steel prices raise production costs for automakers and capital goods manufacturers. Steel producers like Tata Steel benefit from better realizations."
+  },
+  {
+    "id": "steel_price_fall",
+    "trigger_keywords": ["steel prices fall", "steel prices drop", "china steel dump", "steel oversupply", "anti-dumping steel"],
+    "affected_tickers_negative": ["TATASTEEL", "JSWSTEEL", "SAIL"],
+    "affected_tickers_positive": ["TATAMOTORS", "MARUTI", "BAJAJ-AUTO", "M&M", "LT"],
+    "explanation_context": "Falling steel prices improve margins for auto OEMs and capital goods companies. Steel makers face revenue pressure."
+  },
+  {
+    "id": "monsoon_deficit",
+    "trigger_keywords": ["monsoon deficit", "below normal monsoon", "monsoon below normal", "monsoon forecast below", "drought", "poor rainfall", "rainfall shortfall", "weak monsoon", "imd monsoon warning", "monsoon deficient", "below average rainfall", "erratic monsoon"],
+    "affected_tickers_negative": ["M&M", "HEROMOTOCO", "BAJAJ-AUTO", "TATACONSUM", "TITAN"],
+    "affected_tickers_positive": ["TATACHEM", "COROMANDEL", "PIIND"],
+    "explanation_context": "Poor monsoon hurts rural income and farm spending, weighing on tractors, two-wheelers, and FMCG. Agrochemical companies can see demand for pest control in stressed crops."
+  },
+  {
+    "id": "good_monsoon",
+    "trigger_keywords": ["good monsoon", "normal monsoon", "above normal rainfall", "monsoon progress", "monsoon on track", "strong monsoon"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["M&M", "HEROMOTOCO", "BAJAJ-AUTO", "TATACONSUM", "ITC", "HDFCBANK", "M&MFIN"],
+    "explanation_context": "Good monsoon boosts rural incomes, driving demand for tractors, two-wheelers, and rural FMCG. Farm lending by banks and NBFCs also picks up."
+  },
+  {
+    "id": "us_fed_rate_hike",
+    "trigger_keywords": ["us fed rate hike", "federal reserve hike", "fed raises rates", "fomc rate hike", "powell raises", "fed tightening"],
+    "affected_tickers_negative": ["HDFCBANK", "ICICIBANK", "AXISBANK", "SBIN", "TATAMOTORS", "RELIANCE"],
+    "affected_tickers_positive": [],
+    "explanation_context": "US Fed hikes typically trigger FII outflows from emerging markets like India, causing broad market weakness. Sectors with high FII ownership face selling pressure."
+  },
+  {
+    "id": "us_recession_fears",
+    "trigger_keywords": ["us recession", "us gdp shrinks", "us slowdown", "us economic slowdown", "american recession", "us job losses"],
+    "affected_tickers_negative": ["TCS", "INFY", "WIPRO", "TECHM", "TATAELXSI", "DRREDDY", "SUNPHARMA"],
+    "affected_tickers_positive": [],
+    "explanation_context": "US recession fears signal reduced IT spending and delayed tech deals, hitting Indian IT services firms which derive 40-60% of revenue from North America."
+  },
+  {
+    "id": "china_slowdown",
+    "trigger_keywords": ["china slowdown", "china gdp miss", "china economic weakness", "china demand falls", "chinese economy contracts"],
+    "affected_tickers_negative": ["TATASTEEL", "HINDALCO", "COALINDIA", "ADANIPORTS"],
+    "affected_tickers_positive": [],
+    "explanation_context": "China is a major driver of global commodity demand. Its slowdown pressures steel, aluminium, and coal prices, hurting Indian metal companies and port volumes."
+  },
+  {
+    "id": "infrastructure_budget_boost",
+    "trigger_keywords": ["capex boost", "infrastructure spending", "government capital expenditure", "budget capex", "pli scheme", "national infrastructure pipeline", "pm gati shakti"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["LT", "BHEL", "ULTRACEMCO", "AMBUJACEM", "ACC", "TATASTEEL", "POWERGRID", "NTPC"],
+    "explanation_context": "Higher government capital expenditure directly boosts order books for infrastructure players, cement makers, and capital goods companies."
+  },
+  {
+    "id": "ev_policy_push",
+    "trigger_keywords": ["ev policy", "electric vehicle policy", "ev subsidy", "fame scheme", "fame ii", "ev mandate", "electric vehicle target", "ev incentive"],
+    "affected_tickers_negative": ["HEROMOTOCO", "BAJAJ-AUTO"],
+    "affected_tickers_positive": ["TATAMOTORS", "M&M", "TATAPOWER"],
+    "explanation_context": "EV policy support benefits EV-forward OEMs like Tata Motors and M&M while challenging two-wheeler ICE incumbents. Charging infrastructure companies benefit."
+  },
+  {
+    "id": "pharma_usfda_warning",
+    "trigger_keywords": ["usfda warning", "fda warning letter", "warning letter", "import alert", "usfda import ban", "fda 483", "complete response letter", "usfda action", "regulatory action pharma", "fda inspection fail"],
+    "affected_tickers_negative": ["SUNPHARMA", "DRREDDY", "CIPLA", "DIVISLAB", "LUPIN", "AUROPHARMA"],
+    "affected_tickers_positive": [],
+    "explanation_context": "USFDA warning letters or import alerts halt shipments from affected plants, directly hurting US sales which can be 30-50% of Indian pharma revenues."
+  },
+  {
+    "id": "pharma_usfda_approval",
+    "trigger_keywords": ["usfda approval", "fda approves", "anda approved", "nda approval", "anda approval", "tentative approval"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["SUNPHARMA", "DRREDDY", "CIPLA", "DIVISLAB"],
+    "explanation_context": "USFDA drug approvals open US market access, potentially adding tens of millions in revenue depending on the molecule and competition landscape."
+  },
+  {
+    "id": "telecom_tariff_hike",
+    "trigger_keywords": ["telecom tariff hike", "jio tariff increase", "airtel price hike", "mobile tariff rise", "arpu increase"],
+    "affected_tickers_negative": ["IDEA"],
+    "affected_tickers_positive": ["RELIANCE", "HDFCBANK", "ICICIBANK"],
+    "explanation_context": "Tariff hikes benefit Jio (Reliance) and Airtel but pressure cash-strapped Vodafone Idea. Higher ARPU improves telecom sector financial health, reducing bank NPA risk."
+  },
+  {
+    "id": "real_estate_boom",
+    "trigger_keywords": ["housing sales rise", "real estate demand", "residential sales up", "property registrations", "home sales increase", "housing launches"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["ULTRACEMCO", "AMBUJACEM", "ACC", "ASIANPAINT", "PIDILITIND", "HDFCBANK", "ICICIBANK", "MAHLIFE"],
+    "explanation_context": "Real estate activity drives cement, paint, and adhesive demand. Banks see higher home loan disbursals. Housing construction is a key multiplier sector."
+  },
+  {
+    "id": "gold_price_rise",
+    "trigger_keywords": ["gold prices rise", "gold rally", "gold hits record", "gold surges", "bullion rally", "mcx gold"],
+    "affected_tickers_negative": ["TITAN"],
+    "affected_tickers_positive": [],
+    "explanation_context": "Higher gold prices hurt jewellery demand volumes at Titan/Tanishq as consumers defer purchases, though margins may hold on inventory gains short-term."
+  },
+  {
+    "id": "import_duty_hike_electronics",
+    "trigger_keywords": ["import duty electronics", "customs duty mobile", "pcb import duty", "smartphone import duty", "electronics duty hike"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["DIXON"],
+    "explanation_context": "Higher import duties on electronics make local manufacturing more competitive, benefiting EMS (electronics manufacturing services) companies with domestic production."
+  },
+  {
+    "id": "coal_shortage",
+    "trigger_keywords": ["coal shortage", "coal supply crisis", "power shortage coal", "coal stockpile low", "coal supply disruption"],
+    "affected_tickers_negative": ["ADANIPOWER", "TATAPOWER", "NTPC"],
+    "affected_tickers_positive": ["COALINDIA"],
+    "explanation_context": "Coal shortages push up coal prices, squeezing thermal power plant margins. Coal India benefits from higher e-auction premiums during shortage periods."
+  },
+  {
+    "id": "renewable_energy_auction",
+    "trigger_keywords": ["solar auction", "renewable energy bid", "wind energy auction", "solar tender", "green energy capacity award", "ireda financing"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["ADANIGREEN", "TATAPOWER", "NTPC", "POWERGRID"],
+    "explanation_context": "Large renewable capacity auctions signal future revenue for solar and wind energy companies, improving long-term earnings visibility."
+  },
+  {
+    "id": "defense_orders",
+    "trigger_keywords": ["defense contract", "defence order", "military procurement", "hal order", "bharat forge defense", "drdl", "defense indigenization"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["LT", "BHEL", "BEL", "HAL", "COCHINSHIP"],
+    "explanation_context": "Defense contracts directly add to order books of capital goods and defense manufacturers, providing multi-year revenue visibility."
+  },
+  {
+    "id": "fii_outflows",
+    "trigger_keywords": ["fii selling", "fii outflow", "foreign investor selling india", "fpi outflow", "foreign portfolio outflow", "fii exit india"],
+    "affected_tickers_negative": ["HDFCBANK", "ICICIBANK", "INFY", "TCS", "RELIANCE", "KOTAKBANK"],
+    "affected_tickers_positive": [],
+    "explanation_context": "FII selling pressure broad market indices. Large-cap heavyweights with high FII ownership see disproportionate selling. Index-linked stocks face highest impact."
+  },
+  {
+    "id": "fii_inflows",
+    "trigger_keywords": ["fii buying", "fii inflow", "foreign investor buys india", "fpi inflow", "foreign portfolio buying", "fii returns to india"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["HDFCBANK", "ICICIBANK", "INFY", "TCS", "RELIANCE", "KOTAKBANK"],
+    "explanation_context": "FII inflows lift index heavyweights. Large-cap banking and IT stocks with high FII allocations typically lead rallies during inflow cycles."
+  },
+  {
+    "id": "natural_gas_price_rise",
+    "trigger_keywords": ["natural gas price rise", "gas prices surge", "lng prices rise", "gas supply crunch", "henry hub rises"],
+    "affected_tickers_negative": ["ATGL", "GSPL", "IGL", "MGL", "TATACHEM"],
+    "affected_tickers_positive": ["ONGC"],
+    "explanation_context": "Higher natural gas prices raise fuel costs for city gas distributors (CNG players), compressing their margins. ONGC benefits as gas producer."
+  },
+  {
+    "id": "agriculture_msp_hike",
+    "trigger_keywords": ["msp hike", "minimum support price increase", "kharif msp", "rabi msp hike", "crop support price increase"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["M&M", "HEROMOTOCO", "BAJAJ-AUTO", "M&MFIN", "HDFCBANK"],
+    "explanation_context": "MSP hikes boost farm income, driving rural consumption of tractors, two-wheelers, and consumer goods. Rural NBFCs and banks benefit from improved farmer credit quality."
+  },
+  {
+    "id": "aluminium_price_rise",
+    "trigger_keywords": ["aluminium price rise", "aluminum lme", "aluminium surges", "bauxite shortage", "aluminium rally"],
+    "affected_tickers_negative": ["TATAMOTORS", "MARUTI", "BHEL"],
+    "affected_tickers_positive": ["HINDALCO", "NATIONALUM", "VEDL"],
+    "explanation_context": "Aluminium price increases boost Hindalco's realizations (as a major aluminium producer) but raise input costs for auto and capital goods manufacturers."
+  },
+  {
+    "id": "cement_demand_surge",
+    "trigger_keywords": ["cement demand", "cement volumes rise", "housing construction boom", "cement price hike", "cement dispatch growth"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["ULTRACEMCO", "AMBUJACEM", "ACC", "GRASIM"],
+    "explanation_context": "Strong cement demand signals robust construction activity. Cement makers benefit from volume growth and potential price increases."
+  },
+  {
+    "id": "auto_sales_strong",
+    "trigger_keywords": ["auto sales up", "vehicle sales growth", "passenger vehicle record", "two-wheeler sales rise", "siam data", "auto volume growth"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["MARUTI", "TATAMOTORS", "M&M", "BAJAJ-AUTO", "HEROMOTOCO", "EICHERMOT"],
+    "explanation_context": "Strong monthly auto sales data directly confirms demand resilience for OEMs. Dealers and auto ancillaries also benefit."
+  },
+  {
+    "id": "auto_sales_weak",
+    "trigger_keywords": ["auto sales decline", "vehicle sales fall", "passenger vehicle drop", "two-wheeler sales down", "auto demand weak", "siam sales miss"],
+    "affected_tickers_negative": ["MARUTI", "TATAMOTORS", "M&M", "BAJAJ-AUTO", "HEROMOTOCO"],
+    "affected_tickers_positive": [],
+    "explanation_context": "Weak auto sales signal demand slowdown, pressuring OEM revenues and dealer inventory. Auto ancillaries also face volume pressure."
+  },
+  {
+    "id": "banking_npa_rise",
+    "trigger_keywords": ["npa rise", "bad loans increase", "stressed assets banks", "banking npa surge", "gross npa increases"],
+    "affected_tickers_negative": ["SBIN", "HDFCBANK", "ICICIBANK", "AXISBANK", "KOTAKBANK"],
+    "affected_tickers_positive": [],
+    "explanation_context": "Rising bad loans require higher provisioning, directly denting bank profitability. Investors reprice banking stocks downward as credit quality concerns mount."
+  },
+  {
+    "id": "credit_growth_strong",
+    "trigger_keywords": ["credit growth", "bank credit rises", "loan growth accelerates", "rbi credit data", "banking credit strong"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["SBIN", "HDFCBANK", "ICICIBANK", "AXISBANK", "KOTAKBANK", "M&MFIN", "ABCAPITAL"],
+    "explanation_context": "Accelerating credit growth signals improved loan book expansion and revenue for banks and NBFCs."
+  },
+  {
+    "id": "gst_collections_high",
+    "trigger_keywords": ["gst collection record", "gst revenue high", "gst collections rise", "gst exceeds", "indirect tax collections"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["HDFCBANK", "ICICIBANK", "SBIN", "MARUTI", "ULTRACEMCO"],
+    "explanation_context": "Strong GST collections signal healthy economic activity and consumer spending, broadly positive for cyclical sectors like banking, auto, and cement."
+  },
+  {
+    "id": "it_deal_wins",
+    "trigger_keywords": ["large it deal", "it contract win", "outsourcing deal india", "tcs deal", "infosys deal win", "wipro contract"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["TCS", "INFY", "WIPRO", "TECHM", "TATAELXSI"],
+    "explanation_context": "Large deal wins add multi-year revenue visibility to IT companies' order books, signaling strong demand for digital transformation services."
+  },
+  {
+    "id": "semiconductor_shortage",
+    "trigger_keywords": ["chip shortage", "semiconductor shortage", "chip supply crunch", "auto chip shortage", "microchip shortage"],
+    "affected_tickers_negative": ["TATAMOTORS", "MARUTI", "M&M", "BAJAJ-AUTO"],
+    "affected_tickers_positive": [],
+    "explanation_context": "Semiconductor shortages directly constrain vehicle production capacity for automakers, leading to lower volumes than demand would suggest."
+  },
+  {
+    "id": "paint_competition",
+    "trigger_keywords": ["birla opus paint", "jio paint", "paint new entrant", "paint market competition", "ultratech paint"],
+    "affected_tickers_negative": ["ASIANPAINT"],
+    "affected_tickers_positive": [],
+    "explanation_context": "New entrants backed by large conglomerates (Birla, Grasim) into the decorative paint market threaten Asian Paints' dominant market share and pricing power."
+  },
+  {
+    "id": "inflation_high",
+    "trigger_keywords": ["inflation rises", "cpi high", "wpi high", "retail inflation", "food inflation", "core inflation rises"],
+    "affected_tickers_negative": ["HDFCBANK", "ICICIBANK", "TATAMOTORS", "MARUTI", "TATACONSUM"],
+    "affected_tickers_positive": ["TATASTEEL", "ONGC", "HINDALCO"],
+    "explanation_context": "High inflation typically precedes rate hikes, pressuring rate-sensitive sectors. Commodity producers benefit as their output prices rise with inflation."
+  },
+  {
+    "id": "fmcg_rural_revival",
+    "trigger_keywords": ["rural demand recovery", "rural consumption revival", "fmcg rural growth", "village demand up", "bottom of pyramid spending"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["ITC", "TATACONSUM", "HEROMOTOCO", "M&M", "BAJAJ-AUTO"],
+    "explanation_context": "Rural consumption revival drives FMCG volumes and entry-level vehicle demand, benefiting companies with strong rural distribution networks."
+  },
+  {
+    "id": "port_traffic_growth",
+    "trigger_keywords": ["port cargo growth", "container volume up", "cargo traffic india", "exim trade growth", "shipping volumes india"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["ADANIPORTS", "CONCOR"],
+    "explanation_context": "Port traffic growth directly drives revenue for port operators like Adani Ports through higher throughput volumes."
+  },
+  {
+    "id": "aviation_fuel_cost",
+    "trigger_keywords": ["atf price", "aviation turbine fuel", "jet fuel price", "airline fuel cost", "atf hike"],
+    "affected_tickers_negative": ["INDIGO", "SPICEJET"],
+    "affected_tickers_positive": [],
+    "explanation_context": "ATF (jet fuel) is the largest operating cost for airlines. ATF price hikes directly compress airline margins and profitability."
+  },
+  {
+    "id": "hotel_tourism_surge",
+    "trigger_keywords": ["tourism record", "hotel occupancy high", "foreign tourist arrivals up", "domestic tourism boom", "hotel industry revival"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["INDHOTEL", "MHRIL", "LEMONTREE"],
+    "explanation_context": "Surge in tourism and hotel occupancy directly boosts room revenues and RevPAR for hotel chains."
+  },
+  {
+    "id": "digital_payments_growth",
+    "trigger_keywords": ["upi transactions record", "digital payments growth", "fintech transactions", "upi volume", "digital banking growth"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["JIOFIN", "HDFCBANK", "ICICIBANK", "SBIN"],
+    "explanation_context": "Digital payment growth signals financial inclusion and increased transaction banking activity, benefiting payment-focused fintechs and banks with large digital banking platforms."
+  },
+  {
+    "id": "china_border_tension",
+    "trigger_keywords": ["india china border", "galwan valley", "doklam", "china india standoff", "lac tension", "china troops"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["LT", "BHEL", "BEL", "HAL"],
+    "explanation_context": "India-China border tensions historically accelerate defense spending and procurement, benefiting domestic defense manufacturers and capital goods companies."
+  },
+  {
+    "id": "solar_panel_price_fall",
+    "trigger_keywords": ["solar panel prices fall", "solar module cost down", "pv panel price decline", "solar cost reduction"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["ADANIGREEN", "TATAPOWER", "NTPC"],
+    "explanation_context": "Falling solar panel prices improve project economics for renewable energy developers, boosting IRRs for new capacity additions."
+  },
+  {
+    "id": "nbfc_liquidity_squeeze",
+    "trigger_keywords": ["nbfc crisis", "nbfc liquidity", "shadow banking stress", "il&fs contagion", "nbfc default", "nbfc funding squeeze"],
+    "affected_tickers_negative": ["M&MFIN", "ABCAPITAL", "JIOFIN"],
+    "affected_tickers_positive": ["HDFCBANK", "ICICIBANK"],
+    "explanation_context": "NBFC liquidity crises cause market-wide risk aversion toward shadow banks. PSU and large private banks benefit as capital flows toward safer regulated entities."
+  },
+  {
+    "id": "us_h1b_visa_policy",
+    "trigger_keywords": ["h1b visa", "h1b restriction", "us immigration policy", "work visa us", "l1 visa restriction", "it visa"],
+    "affected_tickers_negative": ["TCS", "INFY", "WIPRO", "TECHM"],
+    "affected_tickers_positive": [],
+    "explanation_context": "H1B visa restrictions raise the cost of deploying Indian IT workers onsite at US client locations, squeezing margins for IT services firms."
+  },
+  {
+    "id": "budget_tax_slab_change",
+    "trigger_keywords": ["income tax cut", "personal tax relief", "new tax regime", "standard deduction increase", "tax slab revision", "disposable income budget"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["MARUTI", "TRENT", "TITAN", "VOLTAS", "ITC"],
+    "explanation_context": "Personal income tax cuts boost household disposable income, directly stimulating discretionary spending on cars, lifestyle, jewellery, and consumer durables."
+  },
+  {
+    "id": "textile_export_boost",
+    "trigger_keywords": ["textile export", "apparel export india", "cotton yarn export", "garment export", "pli textile", "fta textile"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["ABFRL", "TRENT"],
+    "explanation_context": "Textile export incentives or FTA benefits improve competitiveness of Indian apparel exporters, boosting order flows for retail and garment companies."
+  },
+  {
+    "id": "generic_drug_price_pressure",
+    "trigger_keywords": ["drug price cut", "nlem price cap", "pharmaceutical price control", "nppa price revision", "essential medicines price"],
+    "affected_tickers_negative": ["SUNPHARMA", "CIPLA", "DRREDDY", "DIVISLAB"],
+    "affected_tickers_positive": [],
+    "explanation_context": "Drug price ceilings under NLEM (National List of Essential Medicines) cap the revenue upside for covered molecules, pressuring domestic pharma margins."
+  },
+  {
+    "id": "adani_group_news",
+    "trigger_keywords": ["adani investigation", "hindenburg adani", "adani regulatory", "adani sebi", "adani probe", "adani fraud allegation"],
+    "affected_tickers_negative": ["ADANIENT", "ADANIPORTS", "ADANIPOWER", "ADANIGREEN", "ADANIENSOL", "ATGL", "AMBUJACEM", "ACC"],
+    "affected_tickers_positive": [],
+    "explanation_context": "Regulatory, legal, or credibility concerns around the Adani Group create contagion selling across all listed Adani companies regardless of individual fundamentals."
+  },
+  {
+    "id": "tata_group_positive",
+    "trigger_keywords": ["tata sons", "tata group restructuring", "tata ipo", "tata air india", "tata semiconductor", "tata investment announcement"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["TCS", "TATAMOTORS", "TATAPOWER", "TATACONSUM", "TITAN", "INDHOTEL", "TRENT"],
+    "explanation_context": "Positive Tata Group announcements create a halo effect across all listed Tata entities as investors re-rate the group's strategic direction."
+  },
+
+  {
+    "id": "quarterly_results_beat",
+    "trigger_keywords": ["beats estimates", "beats expectations", "better than expected results", "profit jumps", "revenue beats", "quarterly profit rises", "net profit up", "pat rises", "ebitda beats", "q3 results", "q2 results", "q1 results", "q4 results", "quarterly earnings beat"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": [],
+    "explanation_context": "Results that beat analyst estimates typically trigger immediate stock re-rating as revised earnings upgrades follow. Sector peers may also see sympathy moves."
+  },
+  {
+    "id": "quarterly_results_miss",
+    "trigger_keywords": ["misses estimates", "below expectations", "profit falls", "revenue misses", "earnings disappointment", "profit declines", "net profit down", "pat falls", "ebitda miss", "weak quarterly results", "margins compressed"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": [],
+    "explanation_context": "Results misses trigger stock corrections as earnings downgrades follow. Guidance cuts compound the impact by signaling sustained weakness."
+  },
+  {
+    "id": "dividend_announcement",
+    "trigger_keywords": ["dividend declared", "interim dividend", "final dividend", "special dividend", "dividend per share", "record date dividend", "dividend announcement", "dividend approved"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": [],
+    "explanation_context": "Dividend announcements signal management confidence in cash flows and are typically rewarded with a short-term premium up to the ex-dividend date."
+  },
+  {
+    "id": "merger_acquisition_india",
+    "trigger_keywords": ["acquires stake", "merger approved", "acquisition completed", "open offer triggered", "takeover bid", "buyout deal india", "strategic stake sale", "demerger approved", "amalgamation india", "business combination"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": [],
+    "explanation_context": "M&A events reprice both acquirer and target. Targets typically trade at a premium to acquisition price; acquirers face short-term pressure on dilution or premium paid."
+  },
+  {
+    "id": "defence_indigenisation",
+    "trigger_keywords": ["atmanirbhar defence", "make in india defence", "defence indigenisation", "import substitution defence", "defence pli", "positive indigenisation list", "defence fdi policy"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["HAL", "BEL", "BDL", "MAZDOCK", "LT", "BHEL"],
+    "explanation_context": "India's defence indigenisation push directly benefits domestic defence manufacturers by mandating local sourcing and limiting imports of listed items."
+  },
+  {
+    "id": "quick_commerce_growth",
+    "trigger_keywords": ["quick commerce", "10 minute delivery", "instant delivery growth", "blinkit growth", "zepto funding", "swiggy instamart", "quick commerce orders"],
+    "affected_tickers_negative": ["DMART"],
+    "affected_tickers_positive": ["ZOMATO", "SWIGGY"],
+    "explanation_context": "Quick commerce growth challenges brick-and-mortar grocery retailers like DMart on convenience while benefiting app-based platforms like Zomato/Blinkit and Swiggy."
+  },
+  {
+    "id": "5g_rollout_india",
+    "trigger_keywords": ["5g rollout india", "5g launch india", "5g spectrum", "5g network expansion", "airtel 5g cities", "jio 5g launch", "5g capex india"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["BHARTIARTL", "RELIANCE", "INDUSTOWER", "TATACOMM"],
+    "explanation_context": "5G rollout boosts ARPU and data revenues for telecom operators and increases tower tenancy for infrastructure providers."
+  },
+  {
+    "id": "palm_oil_price_rise",
+    "trigger_keywords": ["palm oil price rise", "palm oil surge", "edible oil prices up", "vegetable oil price", "palm oil rally"],
+    "affected_tickers_negative": ["HINDUNILVR", "MARICO", "GODREJCP", "DABUR", "EMAMILTD"],
+    "affected_tickers_positive": ["ADANIWILMAR"],
+    "explanation_context": "Palm oil is a key raw material for FMCG companies. Price spikes compress gross margins, especially for products like soaps, hair oils, and edible oils."
+  },
+  {
+    "id": "microfinance_npa_stress",
+    "trigger_keywords": ["microfinance npa", "mfi stress", "microfinance delinquency", "rural loan stress", "kcc npa", "small ticket loan default"],
+    "affected_tickers_negative": ["BANDHANBNK", "IDFCFIRSTB", "SHRIRAMFIN", "CHOLAFIN", "M&MFIN"],
+    "affected_tickers_positive": [],
+    "explanation_context": "Microfinance NPA stress signals deteriorating credit quality in the rural/semi-urban segment, requiring higher provisions that dent earnings for lenders with high MFI exposure."
+  },
+  {
+    "id": "gold_loan_demand",
+    "trigger_keywords": ["gold loan demand", "gold loan growth", "secured lending gold", "gold loan nbfc", "gold loan rate"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["MUTHOOTFIN", "MANAPPURAM"],
+    "explanation_context": "Rising gold loan demand or higher gold prices boost collateral values and loan book growth for gold financing NBFCs."
+  },
+  {
+    "id": "insurance_penetration_push",
+    "trigger_keywords": ["insurance for all", "irdai reform", "bima trinity", "insurance penetration india", "health insurance scheme", "pm jan arogya yojana"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["LICI", "SBILIFE", "HDFCLIFE", "ICICIPRULI", "STARHEALTH"],
+    "explanation_context": "Government initiatives to boost insurance penetration expand the addressable market for both life and health insurers."
+  },
+  {
+    "id": "railway_capex_boost",
+    "trigger_keywords": ["railway budget", "railway capex", "indian railways modernization", "vande bharat", "bullet train india", "rail electrification", "kavach railway"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["RVNL", "IRFC", "IRCTC", "LT", "BHEL", "SIEMENS"],
+    "explanation_context": "Railway capital expenditure announcements directly boost order books for contractors (RVNL, L&T), equipment suppliers (Siemens, BHEL), and financiers (IRFC)."
+  },
+  {
+    "id": "credit_rating_upgrade",
+    "trigger_keywords": ["credit rating upgrade", "rating upgraded", "outlook revised positive", "upgraded to aa", "rating revision upward", "crisil upgrade", "icra upgrade"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": [],
+    "explanation_context": "Credit rating upgrades lower borrowing costs, reduce refinancing risk, and signal improved financial health — typically positive for bond and equity investors."
+  },
+  {
+    "id": "credit_rating_downgrade",
+    "trigger_keywords": ["credit rating downgrade", "rating downgraded", "outlook revised negative", "rating watch negative", "crisil downgrade", "icra downgrade", "watch negative"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": [],
+    "explanation_context": "Credit rating downgrades signal deteriorating financial health, raise borrowing costs, and often trigger institutional selling of debt and equity."
+  },
+  {
+    "id": "real_estate_policy_boost",
+    "trigger_keywords": ["affordable housing policy", "pm awas yojana", "rera notification", "stamp duty cut", "housing loan subsidy", "interest subvention housing"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["DLF", "GODREJPROP", "PRESTIGE", "LODHA", "ULTRACEMCO", "HDFCBANK", "SBIN"],
+    "explanation_context": "Real estate policy support (stamp duty cuts, subsidies) stimulates home buyer demand, benefiting developers, cement makers, and home loan lenders."
+  },
+  {
+    "id": "ev_battery_cost_decline",
+    "trigger_keywords": ["ev battery cost falls", "battery price decline", "lithium cell price down", "battery chemistry improvement", "cell cost reduction ev"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["TATAMOTORS", "M&M", "OLAELEC"],
+    "explanation_context": "Declining battery costs improve EV economics, making electric vehicles more affordable and expanding the total addressable market for EV manufacturers."
+  },
+  {
+    "id": "specialty_chemicals_china_plus_one",
+    "trigger_keywords": ["china plus one chemicals", "china alt sourcing", "specialty chemical india opportunity", "china supply chain shift", "api china alternative"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["SRF", "NAVINFLUOR", "DEEPAKNTR", "DIVISLAB"],
+    "explanation_context": "Global companies diversifying away from China for specialty chemicals and APIs present multi-year order flow opportunities for Indian chemical manufacturers."
+  },
+  {
+    "id": "fmcg_volume_recovery",
+    "trigger_keywords": ["fmcg volume recovery", "fmcg growth picks up", "fmcg demand revival", "consumer staples growth", "hul volume growth", "staples demand"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["HINDUNILVR", "DABUR", "MARICO", "NESTLEIND", "BRITANNIA", "GODREJCP", "COLPAL"],
+    "explanation_context": "FMCG volume recovery signals end of consumer down-trading, benefiting staples companies across categories as volumes and mix improve."
+  },
+  {
+    "id": "it_ai_spending_boom",
+    "trigger_keywords": ["ai spending boom", "generative ai demand", "enterprise ai adoption", "ai transformation deals", "cloud ai workloads", "ai contract india it"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["TCS", "INFY", "WIPRO", "HCLTECH", "TECHM", "PERSISTENT", "LTIM"],
+    "explanation_context": "Enterprise AI adoption drives demand for Indian IT services for implementation, integration, and managed services, providing a multi-year growth tailwind."
+  },
+  {
+    "id": "sebi_action",
+    "trigger_keywords": ["sebi ban", "sebi penalty", "sebi order", "sebi investigation", "sebi insider trading", "market manipulation sebi", "sebi show cause"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": [],
+    "explanation_context": "SEBI regulatory actions against companies or promoters create uncertainty, typically triggering selling until the scope and outcome becomes clearer."
+  },
+  {
+    "id": "order_book_win_infra",
+    "trigger_keywords": ["order win", "bags order", "wins contract", "secures project", "bags project", "order inflow", "new order", "letter of award"],
+    "affected_tickers_negative": [],
+    "affected_tickers_positive": ["LT", "RVNL", "BHEL", "HAL", "BEL", "CGPOWER", "THERMAX", "ABB", "SIEMENS"],
+    "explanation_context": "Large order wins directly improve revenue visibility and order book-to-bill ratios, a key valuation driver for capital goods and infrastructure companies."
+  }
+]
